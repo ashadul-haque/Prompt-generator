@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Generator",
+  "description": "An application that takes a one-sentence user command and expands it into a professional, detailed AI prompt using the Gemini API.",
+  "requestFramePermissions": []
+}
